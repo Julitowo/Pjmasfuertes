@@ -1,0 +1,597 @@
+[
+  {
+    "anime": "Naruto",
+    "personajes": [
+      {
+        "orden": 1,
+        "nombre": "Kaguya Otsutsuki",
+        "poder": "Chakra Primordial + Rinne Sharingan",
+        "habilidad": "Manipulación dimensional, Truth-Seeking Orbs, All-Killing Ash Bones",
+        "edad": "Más de 1000 años",
+        "relevancia": "Madre del chakra, antagonista final, creadora de los shinobi"
+      },
+      {
+        "orden": 2,
+        "nombre": "Naruto Uzumaki (Modo Baryon)",
+        "poder": "Modo Baryon + Kurama + Modo Sabio",
+        "habilidad": "Fusion nuclear de chakra, Rasengan masivo, clones sombra",
+        "edad": 33,
+        "relevancia": "Protagonista principal, Séptimo Hokage, héroe de la guerra ninja"
+      },
+      {
+        "orden": 3,
+        "nombre": "Sasuke Uchiha (Adulto)",
+        "poder": "Rinnegan + Eternal Mangekyo Sharingan",
+        "habilidad": "Susanoo perfecto, Amenotejikara, Chibaku Tensei",
+        "edad": 33,
+        "relevancia": "Deuteragonista, el otro ninja más fuerte, protector de las sombras"
+      },
+      {
+        "orden": 4,
+        "nombre": "Madara Uchiha",
+        "poder": "Rinnegan + Ten-Tails Jinchuriki",
+        "habilidad": "Susanoo perfecto, Limbo clones, manipulación de meteoritos",
+        "edad": "Más de 90 años",
+        "relevancia": "Antagonista principal de la guerra, fundador de Konoha, leyenda Uchiha"
+      },
+      {
+        "orden": 5,
+        "nombre": "Obito Uchiha (Ten-Tails)",
+        "poder": "Ten-Tails Jinchuriki + Kamui",
+        "habilidad": "Truth-Seeking Orbs, intangibilidad, teletransportación dimensional",
+        "edad": 31,
+        "relevancia": "Tobi enmascarado, instigador de la Cuarta Guerra Mundial Shinobi"
+      },
+      {
+        "orden": 6,
+        "nombre": "Hashirama Senju",
+        "poder": "Modo Sabio + Elemento Madera",
+        "habilidad": "Mil Manos Veraces, regeneración, control de Bijuus",
+        "edad": 60,
+        "relevancia": "Primer Hokage, fundador de Konoha, único que derrotó a Madara"
+      },
+      {
+        "orden": 7,
+        "nombre": "Minato Namikaze",
+        "poder": "Modo Sabio + Flying Thunder God",
+        "habilidad": "Teletransportación instantánea, Rasengan, velocidad suprema",
+        "edad": 24,
+        "relevancia": "Cuarto Hokage, padre de Naruto, héroe que salvó Konoha"
+      },
+      {
+        "orden": 8,
+        "nombre": "Itachi Uchiha",
+        "poder": "Mangekyo Sharingan + Susanoo",
+        "habilidad": "Amaterasu, Tsukuyomi, Totsuka Blade, Yata Mirror",
+        "edad": 21,
+        "relevancia": "Genio Uchiha, hermano mayor de Sasuke, espía de Konoha"
+      },
+      {
+        "orden": 9,
+        "nombre": "Nagato/Pain",
+        "poder": "Rinnegan + Six Paths of Pain",
+        "habilidad": "Shinra Tensei, Chibaku Tensei, resurrección",
+        "edad": 35,
+        "relevancia": "Líder de Akatsuki, discípulo de Jiraiya, causó destrucción de Konoha"
+      },
+      {
+        "orden": 10,
+        "nombre": "Kakashi Hatake (DMS)",
+        "poder": "Doble Mangekyo Sharingan temporal",
+        "habilidad": "Kamui perfecto, Susanoo, mil jutsus copiados",
+        "edad": 32,
+        "relevancia": "Sexto Hokage, sensei de Naruto, ninja copia legendario"
+      }
+    ]
+  },
+  {
+    "anime": "Dragon Ball",
+    "personajes": [
+      {
+        "orden": 1,
+        "nombre": "Zeno",
+        "poder": "Omnipotencia Multiversal",
+        "habilidad": "Borrar universos completos instantáneamente",
+        "edad": "Desconocida (miles de millones de años)",
+        "relevancia": "Rey de Todo, ser supremo que gobierna todos los universos"
+      },
+      {
+        "orden": 2,
+        "nombre": "Whis",
+        "poder": "Ultra Instinto Maestro",
+        "habilidad": "Manipulación del tiempo, velocidad superior a la luz, rewind temporal",
+        "edad": "Desconocida (millones de años)",
+        "relevancia": "Ángel instructor de Beerus, uno de los seres más poderosos del multiverso"
+      },
+      {
+        "orden": 3,
+        "nombre": "Beerus",
+        "poder": "Hakai + Ultra Instinto incompleto",
+        "habilidad": "Destrucción absoluta, anulación de la inmortalidad",
+        "edad": "Más de 75 millones de años",
+        "relevancia": "Dios de la Destrucción del Universo 7, catalizador del crecimiento de Goku"
+      },
+      {
+        "orden": 4,
+        "nombre": "Goku (Ultra Instinto)",
+        "poder": "Ultra Instinto + transformaciones Saiyajin",
+        "habilidad": "Movimientos automáticos, Kamehameha perfecto, teletransportación",
+        "edad": 47,
+        "relevancia": "Protagonista principal, guerrero más fuerte del Universo 7"
+      },
+      {
+        "orden": 5,
+        "nombre": "Vegeta (Ultra Ego)",
+        "poder": "Ultra Ego + Destrucción",
+        "habilidad": "Poder destructivo, se fortalece con el daño recibido",
+        "edad": 50,
+        "relevancia": "Príncipe Saiyajin, rival eterno de Goku, deuteragonista"
+      },
+      {
+        "orden": 6,
+        "nombre": "Gohan (Beast)",
+        "poder": "Forma Bestia + potencial liberado",
+        "habilidad": "Masenko supremo, poder explosivo emocional",
+        "edad": 27,
+        "relevancia": "Hijo de Goku, académico convertido en guerrero, protector de la Tierra"
+      },
+      {
+        "orden": 7,
+        "nombre": "Jiren",
+        "poder": "Poder absoluto + meditación",
+        "habilidad": "Energía pura concentrada, barreras impenetrables",
+        "edad": "Desconocida",
+        "relevancia": "Guerrero más fuerte del Universo 11, rival del Torneo de Poder"
+      },
+      {
+        "orden": 8,
+        "nombre": "Frieza (Black)",
+        "poder": "Forma Negra + entrenamiento mental",
+        "habilidad": "Death Beam, supernova, telekinesis",
+        "edad": "Más de 70 años",
+        "relevancia": "Emperador del universo, antagonista icónico, anti-héroe recurrente"
+      },
+      {
+        "orden": 9,
+        "nombre": "Broly (Super Saiyajin Legendario)",
+        "poder": "Super Saiyajin Legendario Full Power",
+        "habilidad": "Poder ilimitado, energía destructiva masiva",
+        "edad": 49,
+        "relevancia": "Saiyajin legendario, poder mutante, guerrero emocional"
+      },
+      {
+        "orden": 10,
+        "nombre": "Cell (Perfecto)",
+        "poder": "Células de todos los guerreros Z",
+        "habilidad": "Regeneración, absorción, técnicas combinadas",
+        "edad": 6,
+        "relevancia": "Bioandroide perfecto, antagonista de los Cell Games"
+      }
+    ]
+  },
+  {
+    "anime": "My Hero Academia",
+    "personajes": [
+      {
+        "orden": 1,
+        "nombre": "All For One (Prime)",
+        "poder": "Robar y otorgar Quirks",
+        "habilidad": "Cientos de Quirks combinados, manipulación de la sociedad",
+        "edad": "Más de 200 años",
+        "relevancia": "Villano supremo, némesis de All Might, señor del mal absoluto"
+      },
+      {
+        "orden": 2,
+        "nombre": "All Might (Prime)",
+        "poder": "One For All al 100%",
+        "habilidad": "Detroit Smash, velocidad supersónica, fuerza ilimitada",
+        "edad": 55,
+        "relevancia": "Símbolo de la Paz, héroe #1, mentor de Deku"
+      },
+      {
+        "orden": 3,
+        "nombre": "Tomura Shigaraki (Complete)",
+        "poder": "Decay + All For One + cuerpos múltiples",
+        "habilidad": "Descomposición total, regeneración, múltiples Quirks",
+        "edad": 21,
+        "relevancia": "Sucesor de All For One, líder de la Liga de Villanos"
+      },
+      {
+        "orden": 4,
+        "nombre": "Izuku Midoriya (100% OFA)",
+        "poder": "One For All + 6 Quirks adicionales",
+        "habilidad": "Delaware Detroit Smash, Blackwhip, Float, Danger Sense",
+        "edad": 16,
+        "relevancia": "Protagonista principal, noveno usuario de One For All"
+      },
+      {
+        "orden": 5,
+        "nombre": "Endeavor",
+        "poder": "Hellflame al máximo",
+        "habilidad": "Prominence Burn, Plus Ultra Prominence Burn",
+        "edad": 46,
+        "relevancia": "Héroe #1 actual, padre de Shoto, llama eterna"
+      },
+      {
+        "orden": 6,
+        "nombre": "Hawks",
+        "poder": "Fierce Wings",
+        "habilidad": "Control total de plumas, velocidad extrema, reconocimiento",
+        "edad": 23,
+        "relevancia": "Héroe #2, espía infiltrado, wings héroe más rápido"
+      },
+      {
+        "orden": 7,
+        "nombre": "Mirio Togata",
+        "poder": "Permeation perfeccionado",
+        "habilidad": "Phantom Menace, intangibilidad táctica",
+        "edad": 18,
+        "relevancia": "Candidato original para OFA, Big Three de UA"
+      },
+      {
+        "orden": 8,
+        "nombre": "Overhaul",
+        "poder": "Overhaul + Monster form",
+        "habilidad": "Descomposición y reconstrucción molecular",
+        "edad": 29,
+        "relevancia": "Antagonista del arco Shie Hassaikai, némesis de Lemillion"
+      },
+      {
+        "orden": 9,
+        "nombre": "Gigantomachia",
+        "poder": "Multiple Quirks + tamaño masivo",
+        "habilidad": "Resistencia infinita, múltiples poderes, fuerza colosal",
+        "edad": "Más de 100 años",
+        "relevancia": "Guardaespaldas leal de All For One, fuerza de la naturaleza"
+      },
+      {
+        "orden": 10,
+        "nombre": "Best Jeanist",
+        "poder": "Fiber Master",
+        "habilidad": "Control total de fibras, restricción masiva",
+        "edad": 35,
+        "relevancia": "Ex-héroe #4, maestro de control de campo"
+      }
+    ]
+  },
+  {
+    "anime": "Demon Slayer",
+    "personajes": [
+      {
+        "orden": 1,
+        "nombre": "Muzan Kibutsuji",
+        "poder": "Rey Demonio Original",
+        "habilidad": "Regeneración perfecta, crear demonios, múltiples formas",
+        "edad": "Más de 1000 años",
+        "relevancia": "Antagonista principal, primer demonio y más poderoso de todos"
+      },
+      {
+        "orden": 2,
+        "nombre": "Yoriichi Tsugikuni",
+        "poder": "Sun Breathing perfecto + Demon Slayer Mark",
+        "habilidad": "See-Through World, Transparent World, técnicas solares",
+        "edad": 85,
+        "relevancia": "Cazador de demonios más fuerte de la historia, creador del Sun Breathing"
+      },
+      {
+        "orden": 3,
+        "nombre": "Kokushibo (Upper Moon 1)",
+        "poder": "Moon Breathing + cuerpo demonio",
+        "habilidad": "Múltiples espadas, técnicas lunares, regeneración",
+        "edad": "Más de 400 años",
+        "relevancia": "Upper Moon más fuerte, hermano de Yoriichi, samurai legendario"
+      },
+      {
+        "orden": 4,
+        "nombre": "Gyomei Himejima",
+        "poder": "Stone Breathing + fuerza física suprema",
+        "habilidad": "Armas de cadena, técnicas defensivas, Demon Slayer Mark",
+        "edad": 27,
+        "relevancia": "Hashira más fuerte, Stone Pillar, fuerza y resistencia supremas"
+      },
+      {
+        "orden": 5,
+        "nombre": "Tanjiro Kamado (Final Form)",
+        "poder": "Sun Breathing + Demon Slayer Mark",
+        "habilidad": "Hinokami Kagura, See-Through World, compasión infinita",
+        "edad": 16,
+        "relevancia": "Protagonista principal, último usuario del Sun Breathing"
+      },
+      {
+        "orden": 6,
+        "nombre": "Douma (Upper Moon 2)",
+        "poder": "Ice Breathing + Blood Demon Art",
+        "habilidad": "Técnicas de hielo, absorción de humanos, clones de hielo",
+        "edad": "Más de 130 años",
+        "relevancia": "Upper Moon 2, asesino de la madre de Inosuke y Shinobu"
+      },
+      {
+        "orden": 7,
+        "nombre": "Akaza (Upper Moon 3)",
+        "poder": "Destructive Death + artes marciales",
+        "habilidad": "Compass Needle, técnicas de combate puro, regeneración rápida",
+        "edad": "Más de 100 años",
+        "relevancia": "Upper Moon 3, asesino de Kyojuro, guerrero honorable"
+      },
+      {
+        "orden": 8,
+        "nombre": "Giyu Tomioka",
+        "poder": "Water Breathing + Dead Calm",
+        "habilidad": "Lull, técnicas defensivas perfectas, Demon Slayer Mark",
+        "edad": 21,
+        "relevancia": "Water Hashira, mentor de Tanjiro, sobreviviente silencioso"
+      },
+      {
+        "orden": 9,
+        "nombre": "Sanemi Shinazugawa",
+        "poder": "Wind Breathing + sangre mareante",
+        "habilidad": "Técnicas de viento cortante, resistencia extrema, Demon Slayer Mark",
+        "edad": 21,
+        "relevancia": "Wind Hashira, hermano de Genya, cazador agresivo"
+      },
+      {
+        "orden": 10,
+        "nombre": "Kyojuro Rengoku",
+        "poder": "Flame Breathing + Ninth Form",
+        "habilidad": "Rengoku, técnicas de fuego, espíritu indomable",
+        "edad": 20,
+        "relevancia": "Flame Hashira, mentor inspiracional, héroe del Tren Infinito"
+      }
+    ]
+  },
+  {
+    "anime": "Dandadan",
+    "personajes": [
+      {
+        "orden": 1,
+        "nombre": "Turbo Granny",
+        "poder": "Entidad Espiritual Antigua",
+        "habilidad": "Velocidad supernatural, maldiciones, manipulación de la realidad",
+        "edad": "Desconocida (siglos)",
+        "relevancia": "Antagonista principal inicial, uno de los espíritus más poderosos"
+      },
+      {
+        "orden": 2,
+        "nombre": "Evil Eye",
+        "poder": "Telekinesis masiva",
+        "habilidad": "Control mental, manipulación de objetos a gran escala",
+        "edad": "Desconocida",
+        "relevancia": "Alien poderoso, antagonista recurrente con poderes psíquicos"
+      },
+      {
+        "orden": 3,
+        "nombre": "Flatwoods Monster",
+        "poder": "Tecnología alien avanzada",
+        "habilidad": "Rayos de energía, vuelo, armadura impenetrable",
+        "edad": "Desconocida",
+        "relevancia": "Alien de alto rango, tecnología superior"
+      },
+      {
+        "orden": 4,
+        "nombre": "Okarun (Powered)",
+        "poder": "Turbo Granny + Alien tech",
+        "habilidad": "Super velocidad, transformación, poderes combinados",
+        "edad": 16,
+        "relevancia": "Protagonista masculino, hybrid de poderes espirituales y aliens"
+      },
+      {
+        "orden": 5,
+        "nombre": "Momo Ayase",
+        "poder": "Poderes psíquicos naturales",
+        "habilidad": "Telekinesis, exorcismo, detección espiritual",
+        "edad": 16,
+        "relevancia": "Protagonista femenina, médium natural con gran potencial"
+      },
+      {
+        "orden": 6,
+        "nombre": "Mantis Shrimp Alien",
+        "poder": "Fuerza de golpe extrema",
+        "habilidad": "Golpes que rompen la realidad, velocidad de ataque suprema",
+        "edad": "Desconocida",
+        "relevancia": "Alien especialista en combate físico puro"
+      },
+      {
+        "orden": 7,
+        "nombre": "Acrobatic Silky",
+        "poder": "Espíritu acrobático vengativo",
+        "habilidad": "Movimientos imposibles, intangibilidad, maldiciones",
+        "edad": "Desconocida (décadas)",
+        "relevancia": "Espíritu trágico con habilidades acrobáticas sobrenaturales"
+      },
+      {
+        "orden": 8,
+        "nombre": "Count Saint-Germain",
+        "poder": "Inmortalidad y alquimia",
+        "habilidad": "Manipulación de elementos, conocimiento ancient",
+        "edad": "Más de 300 años",
+        "relevancia": "Figura histórica con poderes sobrenaturales"
+      },
+      {
+        "orden": 9,
+        "nombre": "Jiji",
+        "poder": "Medium espiritual",
+        "habilidad": "Comunicación con espíritus, resistencia supernatural",
+        "edad": 16,
+        "relevancia": "Amigo de la infancia de Momo, medium experimentado"
+      },
+      {
+        "orden": 10,
+        "nombre": "Seiko Ayase",
+        "poder": "Exorcista veterana",
+        "habilidad": "Rituales de exorcismo, barreras protectoras, conocimiento oculto",
+        "edad": 65,
+        "relevancia": "Abuela de Momo, exorcista profesional con décadas de experiencia"
+      }
+    ]
+  },
+  {
+    "anime": "Bleach",
+    "personajes": [
+      {
+        "orden": 1,
+        "nombre": "Yhwach",
+        "poder": "The Almighty + Soul King powers",
+        "habilidad": "Ver y cambiar el futuro, absorber poderes, omnisciencia",
+        "edad": "Más de 1000 años",
+        "relevancia": "Rey Quincy, antagonista final, hijo del Rey Alma"
+      },
+      {
+        "orden": 2,
+        "nombre": "Sosuke Aizen",
+        "poder": "Kyoka Suigetsu + Hogyoku fusion",
+        "habilidad": "Hipnosis perfecta, regeneración, evolución continua",
+        "edad": "Más de 200 años",
+        "relevancia": "Principal antagonista, ex-capitán, maestro de la manipulación"
+      },
+      {
+        "orden": 3,
+        "nombre": "Ichigo Kurosaki (True Bankai)",
+        "poder": "Shinigami + Quincy + Hollow + Fullbring",
+        "habilidad": "Getsuga Tensho supremo, múltiples transformaciones",
+        "edad": 17,
+        "relevancia": "Protagonista principal, hybrid único con múltiples poderes"
+      },
+      {
+        "orden": 4,
+        "nombre": "Genryusai Yamamoto",
+        "poder": "Zanka no Tachi",
+        "habilidad": "Flames de 15 millones de grados, Bankai destructivo",
+        "edad": "Más de 2000 años",
+        "relevancia": "Capitán Comandante original, shinigami más fuerte en mil años"
+      },
+      {
+        "orden": 5,
+        "nombre": "Gerard Valkyrie",
+        "poder": "The Miracle",
+        "habilidad": "Crecer más fuerte con cada 'muerte', tamaño gigante",
+        "edad": "Desconocida",
+        "relevancia": "Schutzstaffel de Yhwach, corazón del Rey Alma"
+      },
+      {
+        "orden": 6,
+        "nombre": "Lille Barro",
+        "poder": "The X-Axis",
+        "habilidad": "Penetración absoluta, intangibilidad, forma angelical",
+        "edad": "Desconocida",
+        "relevancia": "Primer Quincy en recibir poder de Yhwach, Schutzstaffel"
+      },
+      {
+        "orden": 7,
+        "nombre": "Kenpachi Zaraki",
+        "poder": "Nozarashi + instinto de batalla puro",
+        "habilidad": "Fuerza bruta ilimitada, resistencia extrema, Bankai berserker",
+        "edad": "Desconocida",
+        "relevancia": "Capitán de la 11va División, guerrero más fuerte en combate"
+      },
+      {
+        "orden": 8,
+        "nombre": "Uryu Ishida (Antithesis)",
+        "poder": "The Antithesis + Quincy completo",
+        "habilidad": "Reversión de eventos, arco espiritual supremo",
+        "edad": 17,
+        "relevancia": "Último Quincy, sucesor designado de Yhwach"
+      },
+      {
+        "orden": 9,
+        "nombre": "Kisuke Urahara",
+        "poder": "Benihime + intelecto supremo",
+        "habilidad": "Reestructuración, análisis instantáneo, Bankai quirúrgico",
+        "edad": "Más de 200 años",
+        "relevancia": "Ex-capitán, científico genio, creador de Hogyoku"
+      },
+      {
+        "orden": 10,
+        "nombre": "Byakuya Kuchiki",
+        "poder": "Senbonzakura Kageyoshi",
+        "habilidad": "Mil pétalos cortantes, velocidad extrema, técnicas nobles",
+        "edad": "Más de 200 años",
+        "relevancia": "Capitán de la 6ta División, noble de la familia Kuchiki"
+      }
+    ]
+  },
+  {
+    "anime": "One Punch Man",
+    "personajes": [
+      {
+        "orden": 1,
+        "nombre": "Saitama",
+        "poder": "Fuerza Infinita",
+        "habilidad": "Serious Punch, Consecutive Normal Punches, velocidad luz",
+        "edad": 25,
+        "relevancia": "Protagonista principal, héroe más fuerte, puede derrotar cualquier enemigo con un golpe"
+      },
+      {
+        "orden": 2,
+        "nombre": "Blast",
+        "poder": "Manipulación dimensional",
+        "habilidad": "Portales interdimensionales, teletransportación, energía cósmica",
+        "edad": "Desconocida (40s)",
+        "relevancia": "Héroe Clase S Rank 1, líder de equipo interdimensional"
+      },
+      {
+        "orden": 3,
+        "nombre": "Garou (Monster)",
+        "poder": "Monster God Form",
+        "habilidad": "Adaptación infinita, técnicas marciales cósmicas, evolución constante",
+        "edad": 18,
+        "relevancia": "Hero Hunter, antagonista principal, martial arts prodigio"
+      },
+      {
+        "orden": 4,
+        "nombre": "Boros",
+        "poder": "Collapsing Star Roaring Cannon",
+        "habilidad": "Regeneración, Meteoric Burst, energía destructiva planetaria",
+        "edad": "Desconocida (cientos de años)",
+        "relevancia": "Señor del Universo, único que sobrevivió golpes de Saitama"
+      },
+      {
+        "orden": 5,
+        "nombre": "Tatsumaki",
+        "poder": "Telekinesis suprema",
+        "habilidad": "Levitar ciudades, barreras psíquicas, ataques a nivel continental",
+        "edad": 28,
+        "relevancia": "Héroe Clase S Rank 2, esper más poderosa, Tornado of Terror"
+      },
+      {
+        "orden": 6,
+        "nombre": "King",
+        "poder": "King Engine + suerte extrema",
+        "habilidad": "Intimidación absoluta, supervivencia milagrosa",
+        "edad": 29,
+        "relevancia": "Héroe Clase S Rank 7, 'hombre más fuerte del mundo' (en apariencia)"
+      },
+      {
+        "orden": 7,
+        "nombre": "Silver Fang (Bang)",
+        "poder": "Water Stream Rock Smashing Fist",
+        "habilidad": "Artes marciales supremas, técnicas deflectoras, Awakening Breath",
+        "edad": 81,
+        "relevancia": "Héroe Clase S Rank 3, maestro de artes marciales legendario"
+      },
+      {
+        "orden": 8,
+        "nombre": "Atomic Samurai",
+        "poder": "Atomic Slash",
+        "habilidad": "Cortes a velocidad atómica, Sun Blade, técnicas de espada supremas",
+        "edad": 37,
+        "relevancia": "Héroe Clase S Rank 4, espadachín más rápido"
+      },
+      {
+        "orden": 9,
+        "nombre": "Flashy Flash",
+        "poder": "Velocidad supersónica",
+        "habilidad": "Flashy Kick, técnicas ninja veloces, espada rápida",
+        "edad": 25,
+        "relevancia": "Héroe Clase S Rank 13, ninja más rápido"
+      },
+      {
+        "orden": 10,
+        "nombre": "Genos",
+        "poder": "Cyborg technology",
+        "habilidad": "Incineration Cannons, Machine Gun Blows, actualizaciones constantes",
+        "edad": 19,
+        "relevancia": "Héroe Clase S Rank 14, discípulo de Saitama, cyborg vengativo"
+      }
+    ]
+  }
+]
